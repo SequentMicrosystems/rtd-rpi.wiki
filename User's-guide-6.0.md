@@ -22,7 +22,6 @@ mechanical specifications.
 
 ## FEATURES
 
-```
 - Two ADS1248 24 bit delta-sigma converters (four channels each)
 - Factory accuracy: 0.1%
 - Maximum accuracy (through calibration): 0.01%
@@ -37,7 +36,7 @@ mechanical specifications.
 - On-board hardware watchdog capable of power cycling the Raspberry Pi.
 - On-board resettable fuse
 - Command Line, Node-RED and Python Drivers
-```
+
 Up to eight 8-Channel RTD cards can be stacked on top of one Raspberry Pi. Each card is equipped with a
 32-bit STM processor running at 48MHz. RTD inputs are processed using two ADS1258, 24 bit Delta-
 Sigma converters and can achieve up to 0.01 °C accuracy.
@@ -53,18 +52,17 @@ all eight cards. This feature leaves the remaining 24 GPIOs available for the us
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/7acb34b0-64fd-47f4-97bc-ddd4b35317b4)
 
 2. Mounting hardware
+    - Four M2.5x18mm male-female brass standoffs
+    - Four M2.5x5mm brass screws
+    - Four M2.5 brass nuts
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/5ca5fe38-86dc-4a48-996e-9198cfaefa4c)
-
-a. Four M2.5x18mm male-female brass standoffs
-b. Four M2.5x5mm brass screws
-c. Four M2.5 brass nuts
 
 3. Two jumpers.
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/dfd97a4e-d5b3-443f-a0c6-b61cb0d0461a)
 
-You do not need the jumpers when using only one 8-Channel RTD card. See STACK LEVEL JUMPERS
+You do not need the jumpers when using only one 8-Channel RTD card. See STACK LEVEL JUMPERS 
 section if you plan to use multiple 8-Channel RTD cards.
 
 4. All the required female mating connectors.
@@ -128,7 +126,7 @@ from its own pluggable power connector. A local 3.3V regulator powers the rest o
 Schematic 9).
 
 ```diff
-- We recommend using only one +5V source to power both the Raspberry Pi and the 8-Channel RTD card.
+-We recommend using only one +5V source to power both the Raspberry Pi and the 8-Channel RTD card.
 ```
 Raspberry Pi 3 current consumption: 250 mA @ +5V (could be as high as 2A)
 
