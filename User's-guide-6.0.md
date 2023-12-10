@@ -185,14 +185,14 @@ sudo raspi-config
 
 ```bash
 cd
-git clone https://github.com/SequentMicrosystems/ioplus-rpi.git
-cd ~/ioplus-rpi
+git clone https://github.com/SequentMicrosystems/rtd-rpi.git
+cd ~/rtd-rpi
 sudo make install
-ioplus
+rtd
 ```
 
 ```bash
-cd ~/ioplus-rpi
+cd ~/rtd-rpi
 git pull
 sudo make install
 ```
