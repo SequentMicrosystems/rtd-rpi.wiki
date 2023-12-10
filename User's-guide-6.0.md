@@ -189,8 +189,15 @@ cd
 git clone https://github.com/SequentMicrosystems/rtd-rpi.git
 cd rtd-rpi
 sudo make install
+```
+
+3. Run the software
+```bash
 rtd
 ```
+> The program will respond with a list of available commands.
+
+- After installing the software, you can update it to the latest version with the commands:
 
 ```bash
 cd ~/rtd-rpi
