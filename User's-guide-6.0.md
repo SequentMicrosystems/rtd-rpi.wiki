@@ -86,7 +86,7 @@ sudo make install
 ```bash
 megartd
 ```
-The program will respond with a list of available commands.
+> The program will respond with a list of available commands.
 
 
 ## BOARD LAYOUT
