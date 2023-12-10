@@ -126,7 +126,8 @@ from its own pluggable power connector. A local 3.3V regulator powers the rest o
 Schematic 9).
 
 ```diff
--We recommend using only one +5V source to power both the Raspberry Pi and the 8-Channel RTD card.
+-We recommend using only one +5V source to power
+-both the Raspberry Pi and the 8-Channel RTD card.
 ```
 Raspberry Pi 3 current consumption: 250 mA @ +5V (could be as high as 2A)
 
