@@ -222,5 +222,5 @@ value as close as possible to the 100 ohms end of scale.
 To reset the calibration to the factory value, issue the command
 
 ```bash
-megarts <id> rc[alibrate]
+megartd <id> rc[alibrate]
 ```
