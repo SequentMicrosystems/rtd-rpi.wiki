@@ -78,8 +78,8 @@ section if you plan to use multiple 8-Channel RTD cards.
 3. Install the 8-Channel RTD software from github.com:
 ```bash
 cd
-git clone https://github.com/SequentMicrosystems/megartd-rpi.git
-cd megartd-rpi
+git clone https://github.com/SequentMicrosystems/rtd-rpi.git
+cd rtd-rpi
 sudo make install
 ```
 4. Run the software:
@@ -193,7 +193,7 @@ sudo make install
 
 3. Run the software
 ```bash
-rtd
+megartd
 ```
 > The program will respond with a list of available commands.
 
