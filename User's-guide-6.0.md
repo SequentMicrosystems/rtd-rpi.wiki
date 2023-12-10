@@ -144,7 +144,7 @@ from any of the cards.
 The 8-Channel RTD Card has the mechanical specifications of the Sequent Microsystems Modular
 Industrial format. In can be installed in the 3D printable stackable enslosure.
 
-![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/807f2b97-4673-47c0-a0c3-1c5570cc9676)
+![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/206c0adb-45fb-463b-8c53-0c483a33dab0)
 
 The card is compatible with any card manufactured by Sequent Microsystems and can be mounted in
 any order. You may also intermix cards from other vendors, assuming they do not use the same I2C
