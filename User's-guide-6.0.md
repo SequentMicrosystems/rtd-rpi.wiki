@@ -58,14 +58,14 @@ all eight cards. This feature leaves the remaining 24 GPIOs available for the us
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/5ca5fe38-86dc-4a48-996e-9198cfaefa4c)
 
-3. Two jumpers.
+3. Two jumpers
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/dfd97a4e-d5b3-443f-a0c6-b61cb0d0461a)
 
-You do not need the jumpers when using only one 8-Channel RTD card. See STACK LEVEL JUMPERS 
+> You do not need the jumpers when using only one 8-Channel RTD card. See Stack Level Jumpers 
 section if you plan to use multiple 8-Channel RTD cards.
 
-4. All the required female mating connectors.
+4. All the required female mating connectors
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/08f28784-3284-4b55-aeca-0109faebc5e9)
 
