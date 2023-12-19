@@ -104,8 +104,6 @@ required for a system.
 
 The three left sections of the J11 jumper are used to select the stack level. The two right sections switch the RS485 port source between Raspberry Pi and local processor.
 
-Two jumpers permit selection of PT100 or PT1000 input sensors. Selection is made in groups of four.
-
 
 ## Stack Level Jumpers
 
