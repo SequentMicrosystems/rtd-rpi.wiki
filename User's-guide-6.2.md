@@ -1,4 +1,4 @@
-## GENERAL DESCRIPTION
+## General Description
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/1c3dcd3d-f0fb-4a59-9df3-c046f863823c)
 
@@ -20,7 +20,7 @@ installed in the free 3D printable stackable enclosure. All the cards in this fo
 mechanical specifications.
 
 
-## FEATURES
+## Features
 
 - Two ADS1248 24 bit delta-sigma converters (four channels each)
 - Factory accuracy: 0.1%
@@ -46,7 +46,7 @@ The 8-Channel RTD cards share a serial I2C bus using only two of the Raspberry P
 all eight cards. This feature leaves the remaining 24 GPIOs available for the user. The card works with all versions of Raspberry Pi, from Zero to 5.
 
 
-## WHAT IS IN YOUR KIT
+## What's in Your Kit
 
 1. 8-Channel RTD Data Acquisition Card for Raspberry Pi
 
@@ -63,7 +63,7 @@ all eight cards. This feature leaves the remaining 24 GPIOs available for the us
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/dfd97a4e-d5b3-443f-a0c6-b61cb0d0461a)
 
-> You do not need the jumpers when using only one 8-Channel RTD card. See Stack Level Jumpers 
+> You do not need the jumpers when using only one 8-Channel RTD card. See [Stack Level Jumpers](#stack-level-jumpers) 
 section if you plan to use multiple 8-Channel RTD cards.
 
 4. All the required female mating connectors
@@ -72,7 +72,7 @@ section if you plan to use multiple 8-Channel RTD cards.
 
 
 
-## QUICK START-UP GUIDE
+## Quick Start-up Guide
 
 1. Plug your 8-Channel RTD card on top of your Raspberry Pi and power up the system.
 2. Enable I2C communication on Raspberry Pi using raspi-config.
@@ -90,7 +90,7 @@ megartd
 > The program will respond with a list of available commands.
 
 
-## BOARD LAYOUT
+## Board Layout
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/312b9c74-edac-4e90-95dd-e6072cfbae22)
 
@@ -107,7 +107,7 @@ The three left sections of the J11 jumper are used to select the stack level. Th
 Two jumpers permit selection of PT100 or PT1000 input sensors. Selection is made in groups of four.
 
 
-## STACK LEVEL JUMPERS
+## Stack Level Jumpers
 
 The 8-Channel RTD Card is controlled by Raspberry Pi using only the I2C interface. It occupies the
 address space 0x40 - 0x47. The local address can be configured using the Stack Level Jumpers. Two
@@ -119,7 +119,8 @@ the card, as follows:
 
 ![image](https://github.com/SequentMicrosystems/rtd-rpi/assets/63238534/cf6f4fe0-a535-4a93-9966-c3945010b109)
 
-## POWER REQUIREMENTS
+
+## Power Requirements
 
 The 8-Channel RTD Card requires +5V power, supplied either from the Raspberry Pi expansion bus, or
 from its own pluggable power connector. A local 3.3V regulator powers the rest of the circuits (See
@@ -140,7 +141,7 @@ The 8-Channel RTD Card can be stacked up to eight levels. A multi-stack configur
 from any of the cards.
 
 
-## MECHANICAL SPECIFICATIONS
+## Mechanical Specifications
 
 The 8-Channel RTD Card has the mechanical specifications of the Sequent Microsystems Modular
 Industrial format. In can be installed in the 3D printable stackable enslosure.
@@ -152,7 +153,7 @@ any order. You may also intermix cards from other vendors, assuming they do not 
 address.
 
 
-## HARDWARE WATCHDOG
+## Hardware Watchdog
 
 The 8-Channel RTD card contains a built-in hardware watchdog which will guarantee that your mission-
 critical project will recover and continue running even if Raspberry Pi software hangs up. After power up
@@ -167,7 +168,7 @@ number of resets is stored in flash and can be accessed or cleared from the comm
 watchdog commands are described by the online help function.
 
 
-## SOFTWARE SETUP
+## Software Setup
 
 1. Have your Raspberry Pi ready with the latest OS.
 2. Enable I2C communication:
@@ -205,7 +206,7 @@ git pull
 sudo make install
 ```
 
-## CALIBRATION
+## Calibration
 
 The A/D converter measures the temperature by sending a 1mA current through the RTD-100 sensors
 and measuring the voltage. The current generator is using a 820 Ohms, 0.1% resistor. Thus, the accuracy
