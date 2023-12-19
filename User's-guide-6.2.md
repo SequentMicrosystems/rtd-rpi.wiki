@@ -130,9 +130,12 @@ Schematic 9).
 -We recommend using only one +5V source to power
 -both the Raspberry Pi and the 8-Channel RTD card.
 ```
-Raspberry Pi 3 current consumption: 250 mA @ +5V (could be as high as 2A)
 
-8-Channel RTD Card current consumption: 50 mA @ +5V
+**Raspberry Pi 3** current consumption: 
+- **250 mA** @ +5V (could be as high as 2A)
+
+**8-Channel RTD Card** current consumption:
+- **50 mA** @ +5V
 
 The connector which powers the RTD card can handle up to 4A and is protected by a 3A resettable fuse.
 We recommend using a 5V regulated power supply rated at 3A or higher.
