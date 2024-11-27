@@ -85,7 +85,7 @@ sudo make install
 ```
 4. Run the software:
 ```bash
-megartd
+rtd
 ```
 > The program will respond with a list of available commands.
 
@@ -184,7 +184,7 @@ sudo raspi-config
 
 ![2023-12-04_19-58](https://github.com/SequentMicrosystems/ioplus-rpi/assets/63238534/49451b08-fef6-4bb4-95df-2ae1f0ce5b5c)
 
-2. Install the megartd software from github.com:
+2. Install the rtd software from github.com:
 
 ```bash
 cd
@@ -195,7 +195,7 @@ sudo make install
 
 3. Run the software
 ```bash
-megartd
+rtd
 ```
 > The program will respond with a list of available commands.
 
@@ -217,13 +217,13 @@ The user can further calibrate the board using the command line and a precision,
 First, short the input to be calibrated and issue the command:
 
 ```bash
-megartd <id> c[alibrate] <channel> 0
+rtd <id> c[alibrate] <channel> 0
 ```
 
 Next, connect to the input to be calibrated a precision 0.01% 100 ohms resistor and issue the command:
 
 ```bash
-megartd <id> c[alibrate] <channel> 100
+rtd <id> c[alibrate] <channel> 100
 ```
 
 Any resistor between 0 and 100 ohms can be used, but to achieve best results we recommend using a
@@ -232,5 +232,5 @@ value as close as possible to the 100 ohms end of scale.
 To reset the calibration to the factory value, issue the command
 
 ```bash
-megartd <id> rc[alibrate]
+rtd <id> rc[alibrate]
 ```
