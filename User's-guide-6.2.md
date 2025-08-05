@@ -217,20 +217,20 @@ The user can further calibrate the board using the command line and a precision,
 First, short the input to be calibrated and issue the command:
 
 ```bash
-rtd <id> c[alibrate] <channel> 0
+rtd <id> cal <channel> 0
 ```
 
 Next, connect to the input to be calibrated a precision 0.01% 100 ohms resistor and issue the command:
 
 ```bash
-rtd <id> c[alibrate] <channel> 100
+rtd <id> cal <channel> 100
 ```
 
-Any resistor between 0 and 100 ohms can be used, but to achieve best results we recommend using a
-value as close as possible to the 100 ohms end of scale.
+Any resistor between 0 and 300 ohms can be used, but to achieve the best results, we recommend using a
+value as close as possible to the end of the scale.
 
 To reset the calibration to the factory value, issue the command
 
 ```bash
-rtd <id> rc[alibrate]
+rtd <id> calrst <channel>
 ```
